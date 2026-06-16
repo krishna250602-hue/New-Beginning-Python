@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Krishna | Gen AI Developer</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+
+:root{
+    --primary:#4F46E5;
+    --dark:#111827;
+    --gray:#6B7280;
+    --light:#F8FAFC;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family: Inter, Segoe UI, sans-serif;
+    color:var(--dark);
+    background:white;
+}
+
+/* Navbar */
+
+.navbar{
+    background:white;
+    border-bottom:1px solid #e5e7eb;
+    padding:15px 0;
+}
+
+.navbar-brand{
+    font-weight:700;
+    font-size:1.2rem;
+    color:var(--dark);
+}
+
+.nav-link{
+    color:var(--dark);
+    font-weight:500;
+    margin-left:15px;
+}
+
+.nav-link:hover{
+    color:var(--primary);
+}
+
+/* Logo */
+
+.logo-box{
+    width:42px;
+    height:42px;
+    background:var(--primary);
+    color:white;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border-radius:12px;
+    font-weight:700;
+    font-size:14px;
+}
+
+/* Hero */
+
+.hero{
+    padding-top:180px;
+    padding-bottom:120px;
+}
+
+.hero h1{
+    font-size:4.2rem;
+    font-weight:800;
+    line-height:1.1;
+}
+
+.highlight{
+    color:var(--primary);
+}
+
+.hero p{
+    font-size:1.15rem;
+    color:var(--gray);
+    max-width:700px;
+    margin-top:25px;
+}
+
+.btn-main{
+    background:var(--primary);
+    color:white;
+    padding:12px 28px;
+    border:none;
+    border-radius:12px;
+    font-weight:600;
+}
+
+.btn-main:hover{
+    background:#4338CA;
+    color:white;
+}
+
+.btn-outline-custom{
+    border:1px solid #d1d5db;
+    border-radius:12px;
+    padding:12px 28px;
+}
+
+/* Section */
+
+.section{
+    padding:100px 0;
+}
+
+.section-title{
+    font-size:2rem;
+    font-weight:700;
+    margin-bottom:40px;
+}
+
+/* About */
+
+.about-card{
+    background:var(--light);
+    padding:40px;
+    border-radius:20px;
+}
+
+/* Skills */
+
+.skill{
+    display:inline-block;
+    padding:10px 18px;
+    background:#EEF2FF;
+    color:var(--primary);
+    border-radius:50px;
+    margin:8px;
+    font-weight:500;
+}
+
+/* Projects */
+
+.project-card{
+    border:1px solid #e5e7eb;
+    border-radius:20px;
+    padding:30px;
+    height:100%;
+    transition:0.3s;
+}
+
+.project-card:hover{
+    transform:translateY(-6px);
+}
+
+.project-card h4{
+    font-weight:700;
+}
+
+.project-card a{
+    text-decoration:none;
+    color:var(--primary);
+    font-weight:600;
+}
+
+/* Experience */
+
+.timeline{
+    border-left:3px solid var(--primary);
+    padding-left:25px;
+}
+
+.timeline-item{
+    margin-bottom:40px;
+}
+
+.timeline-item h5{
+    font-weight:700;
+}
+
+/* Contact */
+
+.contact-card{
+    background:var(--light);
+    border-radius:20px;
+    padding:50px;
+}
+
+.social-links a{
+    font-size:24px;
+    color:var(--dark);
+    margin-right:20px;
+    transition:.3s;
+}
+
+.social-links a:hover{
+    color:var(--primary);
+}
+
+/* Footer */
+
+footer{
+    border-top:1px solid #e5e7eb;
+    padding:25px;
+    text-align:center;
+    color:var(--gray);
+}
+
+@media(max-width:768px){
+
+.hero{
+    padding-top:140px;
+}
+
+.hero h1{
+    font-size:2.8rem;
+}
+
+.section{
+    padding:70px 0;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar navbar-expand-lg fixed-top">
+
+<div class="container">
+
+<a class="navbar-brand d-flex align-items-center" href="#">
+
+<div class="logo-box me-2">
+KP
+</div>
+
+</a>
+
+<button class="navbar-toggler"
+type="button"
+data-bs-toggle="collapse"
+data-bs-target="#menu">
+
+<span class="navbar-toggler-icon"></span>
+
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item">
+<a class="nav-link" href="#about">About</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#skills">Skills</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#projects">Projects</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#experience">Experience</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#contact">Contact</a>
+</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</nav>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div class="container">
+
+<h1>
+Building intelligent
+<span class="highlight">
+Generative AI
+</span>
+applications.
+</h1>
+
+<p>
+I'm Krishna, a Generative AI Developer focused on building
+LLM-powered applications, AI agents, RAG systems, and
+automation workflows using Python and modern AI technologies.
+</p>
+
+<div class="mt-4">
+
+<a href="#projects" class="btn btn-main me-3">
+View Projects
+</a>
+
+<a href="#" class="btn btn-outline-custom">
+Download Resume
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section id="about" class="section">
+
+<div class="container">
+
+<h2 class="section-title">
+About Me
+</h2>
+
+<div class="about-card">
+
+<p class="mb-0">
+I specialize in Generative AI development using OpenAI,
+Gemini, LangChain, LangGraph, vector databases, and Python.
+My focus is creating practical AI solutions that automate
+workflows, improve productivity, and solve real-world problems.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- SKILLS -->
+
+<section id="skills" class="section bg-light">
+
+<div class="container">
+
+<h2 class="section-title">
+Tech Stack
+</h2>
+
+<div>
+
+<span class="skill">Python</span>
+<span class="skill">OpenAI API</span>
+<span class="skill">Gemini API</span>
+<span class="skill">LangChain</span>
+<span class="skill">LangGraph</span>
+<span class="skill">CrewAI</span>
+<span class="skill">FastAPI</span>
+<span class="skill">Flask</span>
+<span class="skill">FAISS</span>
+<span class="skill">ChromaDB</span>
+<span class="skill">Pinecone</span>
+<span class="skill">Docker</span>
+<span class="skill">Git</span>
+<span class="skill">GitHub</span>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- PROJECTS -->
+
+<section id="projects" class="section">
+
+<div class="container">
+
+<h2 class="section-title">
+Selected Projects
+</h2>
+
+<div class="row g-4">
+
+<div class="col-md-4">
+
+<div class="project-card">
+
+<h4>AI Resume Analyzer</h4>
+
+<p>
+Analyzes resumes using LLMs and provides candidate matching,
+feedback, and scoring.
+</p>
+
+<a href="#">
+View Project →
+</a>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="project-card">
+
+<h4>RAG Knowledge Assistant</h4>
+
+<p>
+Chat with PDFs and company documents using vector search and
+retrieval augmented generation.
+</p>
+
+<a href="#">
+View Project →
+</a>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="project-card">
+
+<h4>Multi-Agent Research Tool</h4>
+
+<p>
+Automated research and reporting workflow powered by
+LangGraph and CrewAI agents.
+</p>
+
+<a href="#">
+View Project →
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- EXPERIENCE -->
+
+<section id="experience" class="section bg-light">
+
+<div class="container">
+
+<h2 class="section-title">
+Experience
+</h2>
+
+<div class="timeline">
+
+<div class="timeline-item">
+
+<h5>Generative AI Developer</h5>
+
+<p class="text-muted">
+2025 - Present
+</p>
+
+<p>
+Building AI chatbots, AI agents, document intelligence
+systems, and enterprise automation solutions.
+</p>
+
+</div>
+
+<div class="timeline-item">
+
+<h5>Python Developer</h5>
+
+<p class="text-muted">
+2024 - 2025
+</p>
+
+<p>
+Developed APIs, automation tools, and backend services using
+Python and modern web technologies.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact" class="section">
+
+<div class="container">
+
+<div class="contact-card">
+
+<h2>
+Let's Work Together
+</h2>
+
+<p class="text-muted">
+Interested in AI, automation, or collaboration opportunities?
+Feel free to connect.
+</p>
+
+<div class="social-links mt-4">
+
+<a href="#">
+<i class="fab fa-github"></i>
+</a>
+
+<a href="#">
+<i class="fab fa-linkedin"></i>
+</a>
+
+<a href="#">
+<i class="fab fa-x-twitter"></i>
+</a>
+
+<a href="#">
+<i class="fas fa-envelope"></i>
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+© 2026 Krishna.dev • Built with Bootstrap 5
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
